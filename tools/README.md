@@ -10,6 +10,7 @@
 - Captions: see week1-captions.json for tone. Facebook gets the clickable link; Instagram/TikTok get "link in bio".
 - Audience (Dion, 25 Nov 2026): think big. TLC serves businesses, schools and organisations of every size, in South Africa and beyond. Never say "small business" or use #SmallBusinessSA; use tags like #BusinessWebsites #WebDesign #SEO #AEO #TalentLearnConsult.
 - Rules: no prices on posters; no invented stats or claims; only list client sites that are live (Power Tech Link Solutions is excluded).
+- Skosana JR Logistics is EXCLUDED from all references from 4 Dec 2026 (client has not paid). Only name B A Appliances and RCA Charisma.
 
 ## Brief: business email now included (Dion, 26 Nov 2026)
 - New: every TLC hosted website package includes a professional email on the client's own domain (you@yourbusiness, not a free Gmail).

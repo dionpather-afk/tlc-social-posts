@@ -223,19 +223,18 @@ Tell us what you need: https://talentlearnconsult.com/website
 ```
 
 ## Post 5: 2026-12-06T12:00:00+02:00
-**Hook:** Three businesses. Three different websites.
+**Hook:** Two businesses. Two different websites.
 
 - Feed: https://raw.githubusercontent.com/dionpather-afk/tlc-social-posts/main/2026-batch-dec05/post5-feed.png
 - Vertical: https://raw.githubusercontent.com/dionpather-afk/tlc-social-posts/main/2026-batch-dec05/post5-vertical.png
 
 ### Facebook
 ```
-Three businesses. Three different websites. 💜
+Two businesses. Two different websites. 💜
 
-An appliance repair business, a logistics company and a church community. Each website designed and built by TLC around the people it serves:
+An appliance repair business and a church community. Each website designed and built by TLC around the people it serves:
 
 ✅ B A Appliances Spares and Repairs
-✅ Skosana JR Logistics
 ✅ RCA Charisma
 
 Yours could be next 👉 https://talentlearnconsult.com/website
@@ -245,12 +244,11 @@ Or WhatsApp us on 064 224 9229
 ```
 ### Instagram
 ```
-Three businesses. Three different websites. 💜
+Two businesses. Two different websites. 💜
 
-An appliance repair business, a logistics company and a church community. Each website designed and built by TLC around the people it serves:
+An appliance repair business and a church community. Each website designed and built by TLC around the people it serves:
 
 ✅ B A Appliances Spares and Repairs
-✅ Skosana JR Logistics
 ✅ RCA Charisma
 
 Yours could be next 👉 link in bio
@@ -260,15 +258,15 @@ Or WhatsApp us on 064 224 9229
 ```
 ### TikTok (title: Made to fit 💜)
 ```
-Three businesses, three different websites: B A Appliances Spares and Repairs, Skosana JR Logistics and RCA Charisma. All built by TLC. Yours could be next 👉 link in bio
+Two businesses, two different websites: B A Appliances Spares and Repairs and RCA Charisma. All built by TLC. Yours could be next 👉 link in bio
 Or WhatsApp us on 064 224 9229
 
 #WebDesign #OurWork #TalentLearnConsult
 ```
 ### LinkedIn
 ```
-An appliance repair business, a logistics company and a church community: three websites designed and built by TLC, each around the people it serves.
-B A Appliances Spares and Repairs, Skosana JR Logistics and RCA Charisma.
+An appliance repair business and a church community: two websites designed and built by TLC, each around the people it serves.
+B A Appliances Spares and Repairs and RCA Charisma.
 Yours could be next: https://talentlearnconsult.com/website
 
 #WebDesign #BusinessWebsites #OurWork

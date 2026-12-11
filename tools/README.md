@@ -22,3 +22,11 @@
 - Call to action: talentlearnconsult.com/website, "tell us what you need".
 - On these email posters (poster small print or caption), say: "Your email works while your monthly service is active."
 - Don't: say how many email addresses come with it; quote prices or discounts; promise "free forever".
+
+## Brief: "work has moved online" hook (Dion, 11 Dec 2026)
+- Approved by Dion for the NEXT batch: use ONE poster with this hook (pick the best fit, use the other in a later batch):
+  - "Your customers don't drive past your shop anymore. They search for you. Will they find you?"
+  - "Work has moved online. Has your business?"
+- NO statistics on this poster or its captions. The remote-work numbers Dion saw (Google searches "doubled", job ads "fourfold", Randstad "41%")
+  were checked on 11 Dec 2026 and are wrong or untraceable, and none are South African. Do not use them.
+- After the batch that uses it is approved, move the used hook into this line as "used" so it is never repeated.
